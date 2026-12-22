@@ -1,0 +1,10 @@
+# Core (required)
+PySide6>=6.10
+SQLAlchemy>=2.0.40
+pydantic>=2.12
+psutil>=7.0
+dnspython>=2.7
+pyqtgraph>=0.13.7
+numpy>=2.0
+networkx>=3.4
+platformdirs>=4.3

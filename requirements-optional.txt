@@ -1,0 +1,4 @@
+# Optional features - the application runs without any of these.
+scapy>=2.6       # layer-2 ARP sweep (also needs the Npcap driver, installed by you)
+pysnmp>=7.1      # SNMP v2c / v3 monitoring
+paramiko>=3.5    # read-only SSH diagnostics
